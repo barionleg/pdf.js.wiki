@@ -1,5 +1,7 @@
-[Welcome to the pdf.js wiki!
-](https://github.com/barionleg/pdf.js/wiki/Home)
+[Welcome to the pdf.js wiki!](https://github.com/barionleg/pdf.js/wiki/Home)
+
+
+# e-books, pdf-tts, lokalt:  E:\WEBB_OFFLINE\webreadaloud
 
 
 https://barionleg.github.io/pdf.js/
